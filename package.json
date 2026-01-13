@@ -1,0 +1,36 @@
+{
+  "name": "crx-downloads-manager",
+  "version": "1.0.0",
+  "description": "A robust Chrome downloads API manager for extensions with batch download support",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "types.js",
+  "scripts": {
+    "build": "rollup -c",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "chrome",
+    "download",
+    "downloads",
+    "manager",
+    "extension",
+    "batch-download"
+  ],
+  "author": "Mrlhz",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Mrlhz/crx-downloads-manager.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Mrlhz/crx-downloads-manager/issues"
+  },
+  "homepage": "https://github.com/Mrlhz/crx-downloads-manager#readme",
+  "devDependencies": {
+    "@rollup/plugin-commonjs": "^29.0.0",
+    "@rollup/plugin-node-resolve": "^16.0.3",
+    "@rollup/plugin-terser": "^0.4.4",
+    "rollup": "^4.55.1"
+  }
+}
